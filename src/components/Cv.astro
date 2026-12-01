@@ -8,7 +8,7 @@ import Todo from './Todo.astro';
 import ResoluLogo from '../assets/brand/resolu-logo.svg';
 import photo from '../assets/profile.jpg';
 import type { Lang } from '../data/cv';
-import { education, experience, languages, langs, person, services, skills, venture } from '../data/cv';
+import { education, experience, interests, languages, langs, person, services, skills, softSkills, venture } from '../data/cv';
 import { locales, showDrafts, t, ui } from '../lib/i18n';
 
 const { lang } = Astro.props as { lang: Lang };
@@ -73,6 +73,10 @@ const ext = { rel: 'noopener noreferrer', target: '_blank' } as const;
 						))
 					}
 				</div>
+				<div>
+					<dt class="label">{s.interests}</dt>
+					<dd>{interests.map((i) => t(i, lang)).join(' · ')}</dd>
+				</div>
 			</dl>
 		</aside>
 	</section>
@@ -96,6 +100,16 @@ const ext = { rel: 'noopener noreferrer', target: '_blank' } as const;
 					</div>
 				))
 			}
+			<div>
+				<dt class="label">{t(softSkills.label, lang)}</dt>
+				<dd>
+					<ul>
+						{softSkills.items.map((item) => (
+							<li>{t(item, lang)}</li>
+						))}
+					</ul>
+				</dd>
+			</div>
 		</dl>
 	</section>
 

@@ -382,6 +382,31 @@ export const skills: { label: L; items: string[] }[] = [
 	},
 ];
 
+/** Leadership and collaboration: each item is backed by an entry above (Lojelis team, BankSoft process, client projects). */
+export const softSkills = {
+	label: { en: 'Leadership & collaboration', pt: 'Liderança e colaboração', fr: 'Leadership et collaboration' } satisfies L,
+	items: [
+		{ en: 'Technical leadership and delivery ownership', pt: 'Liderança técnica e responsabilidade pela entrega', fr: 'Leadership technique et pilotage de la livraison' },
+		{ en: 'Team management', pt: 'Gestão de equipe', fr: 'Management d’équipe' },
+		{ en: 'Setting up engineering processes', pt: 'Estruturação de processos de engenharia', fr: 'Mise en place de processus d’ingénierie' },
+		{ en: 'Client communication and requirements gathering', pt: 'Comunicação com clientes e levantamento de requisitos', fr: 'Relation client et recueil des besoins' },
+		{ en: 'Knowledge sharing and documentation', pt: 'Compartilhamento de conhecimento e documentação', fr: 'Partage de connaissances et documentation' },
+		{ en: 'Autonomy', pt: 'Autonomia', fr: 'Autonomie' },
+		{ en: 'Adaptability (lived in three countries)', pt: 'Adaptabilidade (morei em três países)', fr: 'Adaptabilité (vécu dans trois pays)' },
+		{ en: 'Organisation and attention to detail', pt: 'Organização e atenção aos detalhes', fr: 'Organisation et rigueur' },
+	] satisfies L[],
+};
+
+/** Interests: the previous site's list plus triathlon. Review before publishing. */
+export const interests: L[] = [
+	{ en: 'Triathlon', pt: 'Triatlo', fr: 'Triathlon' },
+	{ en: 'Travel', pt: 'Viagens', fr: 'Voyage' },
+	{ en: 'Photography', pt: 'Fotografia', fr: 'Photographie' },
+	{ en: 'Cooking', pt: 'Culinária', fr: 'Cuisine' },
+	{ en: 'Hiking', pt: 'Trilhas', fr: 'Randonnée' },
+	{ en: 'Football', pt: 'Futebol', fr: 'Football' },
+];
+
 // Levels kept from the previous site (100 / 80 / 70 / 25 %). Review before publishing.
 export const languages: { name: L; level: L; value: number }[] = [
 	{ name: { en: 'Portuguese', pt: 'Português', fr: 'Portugais' }, level: { en: 'Native', pt: 'Nativo', fr: 'Langue maternelle' }, value: 4 },
